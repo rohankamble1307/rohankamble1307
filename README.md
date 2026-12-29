@@ -37,8 +37,6 @@
 
 ## 📌 Projects
 
-## 📌 Projects
-
 🤖 **Multi-Agent AI Assistant**  
 - Developed an AI assistant using a multi-agent architecture  
 - Main agent coordinates specialized agents  
@@ -66,9 +64,6 @@
 - Includes duplicate document detection  
 - Designed to simplify invoice and document verification  
 
-
-
-🚀 More AI/ML & Real-World Projects Coming Soon...
 
 🚀 **More AIML & Real-World Projects Coming Soon...**
 
