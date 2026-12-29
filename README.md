@@ -70,6 +70,3 @@
 </p>
 
 ---
-
-
-   ye mera purana hai
