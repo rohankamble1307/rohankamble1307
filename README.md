@@ -37,17 +37,38 @@
 
 ## 📌 Projects
 
-🔍 **Fake News Detection (NLP)**  
-- Built using TF-IDF & Passive Aggressive Classifier  
-- Achieved ~99% accuracy  
+## 📌 Projects
 
-💳 **Credit Card Fraud Detection**  
-- Machine Learning model to detect fraudulent transactions  
-- Focused on real-world financial data  
+🤖 **Multi-Agent AI Assistant**  
+- Developed an AI assistant using a multi-agent architecture  
+- Main agent coordinates specialized agents  
+- Focused on modular AI-powered task execution  
 
-🏠 **House Price Prediction**  
-- Used regression techniques to estimate housing prices  
-- Applied data preprocessing & feature engineering  
+🧠 **Self-Hosted LLM Serving Platform**  
+- Built a centralized API for serving self-hosted language models  
+- Implemented team API keys, rate limits and monthly token quotas  
+- Added usage tracking and cost attribution  
+- Integrated Prometheus and Grafana for monitoring  
+- Used llama.cpp with Qwen2.5 for CPU-based inference
+
+🎟️ **Event Ticketing API**  
+- Backend API for event ticket booking  
+- Focused on reliable reservation management  
+- Designed to prevent double-booking 
+
+🌦️ **UK Wind Forecast Dashboard**  
+- Developed a dashboard for UK wind forecast information  
+- Includes weather-related data visualization  
+- Built using JavaScript
+
+📄 **Doc Intake – AI-Powered Document Processing**  
+- Built a document intake and processing system  
+- Includes duplicate document detection  
+- Designed to simplify invoice and document verification  
+
+
+
+🚀 More AI/ML & Real-World Projects Coming Soon...
 
 🚀 **More AIML & Real-World Projects Coming Soon...**
 
